@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>FuelAnalyzerPro</AssemblyName>
+    <RootNamespace>FuelAnalyzer</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ApplicationIcon>Resources\fuel.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Authors>Shahroz Ahmed - UET Lahore</Authors>
+    <Description>Fuel Consumption Analyzer Pro</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- MySQL Connector -->
+    <PackageReference Include="MySql.Data" Version="8.3.0" />
+  </ItemGroup>
+
+</Project>
