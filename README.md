@@ -1,6 +1,6 @@
 # ⛽ FuelAnalyzer Pro
 
-> A **Fuel Consumption Analyzer** desktop application built with **C# WinForms** and **MySQL** database backend. Features a fully animated dark-mode UI with real-time dashboard, charts, and multi-vehicle tracking.
+> aha tamatar bazr mazedaaar
 
 ---
 
